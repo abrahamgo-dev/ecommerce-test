@@ -40,3 +40,18 @@ select:focus-visible {
   padding-left: 1.5rem;
   padding-right: 1.5rem;
 }
+
+/* Efecto Ken Burns sutil para el fondo del hero */
+@keyframes hero-zoom {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.08);
+  }
+}
+
+.animate-hero-zoom {
+  animation: hero-zoom 20s ease-in-out infinite alternate;
+  will-change: transform;
+}
